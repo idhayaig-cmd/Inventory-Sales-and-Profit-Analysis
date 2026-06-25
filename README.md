@@ -4,7 +4,7 @@ DATASET: 1) List of Orders
 2) Order Details
 3) Sales Target
 
-# Key Fields
+## Key Fields
 Order ID, Order Date, Customer Name, City, State, Category, Amount, Profit,Sub-Category, Quantity, Amount, Month of Order Date,Target,Category Type, Total Revenue, Sales Category.
 
 ## Description
@@ -14,7 +14,6 @@ This Project uses a dataset contains information on "Sales and Profit".The Aim o
 ## Goal
 
 Analyses new calculated column of Category Type, Total Revenue, Sales Category and new Measures of Total Number of Order,Average Profit in Delhi,Year-to-Date (YTD) Sales.
-
 
 ### Dependencies
 
@@ -27,5 +26,11 @@ Idaya Gracy Jude
 ## License
 
 This project is licensed under the [Idaya Gracy Jude] License - see the idhayaig-cmd file for details
+
+
+
+
+
+
 
 
